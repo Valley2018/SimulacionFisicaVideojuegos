@@ -1,4 +1,5 @@
 #include "ParticleSys.h"
+
 #include <algorithm>
 
 ParticleSys::ParticleSys(Vector3D _pos, Vector3D _vel, Vector3D _ac, float _damp, float _mass, float _lifeTime, float _size, Vector3D dist, Vector4 _color, Particle::Shape _shape, physx::PxQuat rot,
@@ -96,3 +97,5 @@ void ParticleSys::update(double dt) {
         }
     }
 }
+
+

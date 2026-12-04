@@ -261,6 +261,9 @@
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Muelles\ElasticBand.cpp" />
+    <ClCompile Include="Force\ElasticBandFG.h" />
+    <ClCompile Include="Muelles\Muelle.cpp" />
     <ClCompile Include="ProyectoFinal\BolaDeFuego.cpp" />
     <ClCompile Include="ProyectoFinal\Goblin.cpp" />
     <ClCompile Include="ProyectoFinal\GoblinSpell.cpp" />
@@ -278,11 +281,17 @@
     <ClCompile Include="RenderUtils.cpp" />
     <ClCompile Include="Render\Camera.cpp" />
     <ClCompile Include="Render\Render.cpp" />
+    <ClCompile Include="Scenes\P4S_Scene.h" />
     <ClCompile Include="Scenes\Scene.cpp" />
     <ClCompile Include="Scenes\SceneManager.cpp" />
     <ClCompile Include="Proyectil\Weapon.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Force\BuoyancyFG.h" />
+    <ClInclude Include="Muelles\ElasticBand.h" />
+    <ClInclude Include="Force\AnchoredSpringFG.h" />
+    <ClInclude Include="Force\SpringForceGenerator.h" />
+    <ClInclude Include="Muelles\Muelle.h" />
     <ClInclude Include="ProyectoFinal\BolaDeFuego.h" />
     <ClInclude Include="Force\ExplosionGen.h" />
     <ClInclude Include="ProyectoFinal\FireForceGenerator.h" />

@@ -1,8 +1,8 @@
 #pragma once
 
 #include "Scene.h"
-#include "Vector3D.h"
-#include "RenderUtils.hpp"
+#include "../Vector3D.h"
+#include "../RenderUtils.hpp"
 #include <vector>
 
 //Escena 3 (Práctica 0, reto C): Se carga con la tecla 3

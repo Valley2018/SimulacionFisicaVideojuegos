@@ -8,7 +8,7 @@ class Particle
 public:
 	enum Shape { BOX, SPHERE, CAPSULE };
 
-	Particle(Vector3D _pos = Vector3D(0,0,0), Vector3D _vel = Vector3D(0, 0, 0), Vector3D _ac = Vector3D(0, 0, 0), float _damp = 1.0f, float mass = 0.0f, float _lifeTime = -1, float size = 0.5f, Vector4 _color = Vector4(1.0, 1.0, 1.0, 1.0), Shape s = SPHERE, physx::PxQuat rot = physx::PxQuat(physx::PxIdentity));
+	Particle(Vector3D _pos = Vector3D(0,0,0), Vector3D _vel = Vector3D(0, 0, 0), Vector3D _ac = Vector3D(0, 0, 0), float _damp = 1.0f, float mass = 0.0f, float _lifeTime = -1, float size = 0.5f, Vector4 _color = Vector4(1.0, 1.0, 1.0, 1.0), Shape s = SPHERE, physx::PxQuat rot = physx::PxQuat(physx::PxIdentity), float height = -1);
 	~Particle();
 
 	void integrate(double t);
@@ -19,8 +19,8 @@ public:
 	Vector3D getSpeed() { return vel; }
 	void setVel(Vector3D v) { vel = v; }
 	void setAc(Vector3D a) { ac = a; }
-	void applyForce(Vector3D f) { force = f;  ac = force * pow(mass, -1);
-	}
+	void applyForce(Vector3D f) { force = f;  ac = force * pow(mass, -1); }
+	void addForce(Vector3D f) { force += f;  ac = force * pow(mass, -1); }
 	float setLifeTime(double dt) { return lifeTime -= dt; }
 	Vector3D getPos() {  return transform.p; }
 

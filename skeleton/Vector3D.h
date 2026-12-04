@@ -77,6 +77,10 @@ public:
 		return *this;
 	}
 
+	float operator*(const Vector3D& other) const {
+		return x * other.x +	y * other.y + z * other.z;
+	}
+
 	//Operador de conversión a PhysX
 	operator physx::PxVec3() const {
 		return physx::PxVec3(x, y, z);

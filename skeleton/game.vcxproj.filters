@@ -51,6 +51,10 @@
     <ClCompile Include="ProyectoFinal\MagneticSpell.cpp">
       <Filter>ProyectoFinal\Hechizos</Filter>
     </ClCompile>
+    <ClCompile Include="Scenes\P4S_Scene.h" />
+    <ClCompile Include="Muelles\Muelle.cpp" />
+    <ClCompile Include="Force\ElasticBandFG.h" />
+    <ClCompile Include="Muelles\ElasticBand.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="core.hpp" />
@@ -134,6 +138,11 @@
     <ClInclude Include="ProyectoFinal\MagneticForceGenerator.h">
       <Filter>Force</Filter>
     </ClInclude>
+    <ClInclude Include="Muelles\Muelle.h" />
+    <ClInclude Include="Force\SpringForceGenerator.h" />
+    <ClInclude Include="Force\AnchoredSpringFG.h" />
+    <ClInclude Include="Muelles\ElasticBand.h" />
+    <ClInclude Include="Force\BuoyancyFG.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Render">

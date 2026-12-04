@@ -1,7 +1,6 @@
 #include "Particle.h"
-
 //Inicializar valores de la partícula
-Particle::Particle(Vector3D _pos, Vector3D _vel, Vector3D _ac, float _damp, float _mass, float _lifeTime,  float size, Vector4 _color, Shape _s, physx::PxQuat _rot) {
+Particle::Particle(Vector3D _pos, Vector3D _vel, Vector3D _ac, float _damp, float _mass, float _lifeTime,  float size, Vector4 _color, Shape _s, physx::PxQuat _rot, float height) {
     s = _s;
 
     physx::PxShape* shape = nullptr;
@@ -11,6 +10,9 @@ Particle::Particle(Vector3D _pos, Vector3D _vel, Vector3D _ac, float _damp, floa
         break;
 
     case BOX:
+        if (height != -1)
+            shape = CreateShape(physx::PxBoxGeometry(size, height, size));
+        else
         shape = CreateShape(physx::PxBoxGeometry(size, size, size));
         break;
 

@@ -28,6 +28,7 @@
 #include "Scenes/P1S_Scene2.h"
 #include "Scenes/P2S_Scene.h"
 #include "Scenes/P3S_Scene.h"
+#include "Scenes/P4S_Scene.h"
 #include "ProyectoFinal/LaboratorioScene.h"
 
 #include <foundation/PxSimpleTypes.h>
@@ -111,6 +112,7 @@ void initPhysics(bool interactive)
 	SceneManager::instance().registerScene<P1S_Scene2>("Escena P12");
 	SceneManager::instance().registerScene<P2S_Scene>("Escena P2");
 	SceneManager::instance().registerScene<P3S_Scene>("Escena P3");
+	SceneManager::instance().registerScene<P4S_Scene>("Escena P4");
 
 	SceneManager::instance().registerScene<LaboratorioScene>("Lab");
 	

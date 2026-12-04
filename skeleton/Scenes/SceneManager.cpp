@@ -48,7 +48,7 @@ void SceneManager::update(double dt) {
 // permite centralizar atajos globales si se desea en el futuro.
 void SceneManager::keyPress(unsigned char key, const physx::PxTransform& cameraTransform) {
     // Teclas globales de navegación entre prácticas
-    if (key == '9') {
+    if (key == '0') {
         changeScene("Lab");
         return; // Consumimos el evento para que no interfiera con la escena
     }
@@ -78,6 +78,10 @@ void SceneManager::keyPress(unsigned char key, const physx::PxTransform& cameraT
     }
     else if (key == '7') {
         changeScene("Escena P3");
+        return; // Consumimos el evento para que no interfiera con la escena
+    }
+    else if (key == '8') {
+        changeScene("Escena P4");
         return; // Consumimos el evento para que no interfiera con la escena
     }
     // Si no es una tecla de navegación global, se la pasamos a la escena activa

@@ -1,5 +1,5 @@
 #pragma once
-#include "Particle.h"
+#include "../Particle/Particle.h"
 
 //Clase abstracta ForceGenerator, base de los generadores de fuerza.
 class ForceGenerator

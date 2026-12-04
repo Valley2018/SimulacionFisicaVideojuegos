@@ -1,7 +1,6 @@
 #pragma once
 #include "ForceGenerator.h"
 #include "../Vector3D.h"
-#include <iostream>
 
 //Generador de gravedad. Se desactiva/activa con 'g'.
 class GravityGen : public ForceGenerator
@@ -21,7 +20,6 @@ public:
 
 	void keyPressed(unsigned char key) {
 		if (key == 'G') activated = !activated;
-		std::cout << activated << std::endl;
 	}
 	virtual bool isActivated() override { return activated; }
 
