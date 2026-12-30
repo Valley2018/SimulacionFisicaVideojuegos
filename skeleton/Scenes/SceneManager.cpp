@@ -48,40 +48,45 @@ void SceneManager::update(double dt) {
 // permite centralizar atajos globales si se desea en el futuro.
 void SceneManager::keyPress(unsigned char key, const physx::PxTransform& cameraTransform) {
     // Teclas globales de navegación entre prácticas
-    if (key == '0') {
-        changeScene("Lab");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '1') {
-        changeScene("Escena P0");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '2') {
-        changeScene("Escena P02");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '3') {
-        changeScene("Escena P03");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '4') {
-        changeScene("Escena P1");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '5') {
-        changeScene("Escena P12");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '6') {
-        changeScene("Escena P2");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '7') {
-        changeScene("Escena P3");
-        return; // Consumimos el evento para que no interfiera con la escena
-    }
-    else if (key == '8') {
-        changeScene("Escena P4");
+    //if (key == '0') {
+    //    changeScene("Lab");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '1') {
+    //    changeScene("Escena P0");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '2') {
+    //    changeScene("Escena P02");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '3') {
+    //    changeScene("Escena P03");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '4') {
+    //    changeScene("Escena P1");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '5') {
+    //    changeScene("Escena P12");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '6') {q
+    //    changeScene("Escena P2");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '7') {
+    //    changeScene("Escena P3");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else if (key == '8') {
+    //    changeScene("Escena P4");
+    //    return; // Consumimos el evento para que no interfiera con la escena
+    //}
+    //else 
+    if (key == 'q') {
+        changeScene("Escena P5");
         return; // Consumimos el evento para que no interfiera con la escena
     }
     // Si no es una tecla de navegación global, se la pasamos a la escena activa
