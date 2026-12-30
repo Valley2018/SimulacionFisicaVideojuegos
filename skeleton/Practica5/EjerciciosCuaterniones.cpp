@@ -243,9 +243,9 @@ PxQuat EjerciciosCuaterniones::ejercicio4()
 PxQuat EjerciciosCuaterniones::ejercicio5()
 {
 	// TODO: angulos de Euler intrinsecos z-y-z equivalentes al ejercicio 1a (Ver ejercicio 2)
-	float z1 = PxPi / 2.0f;
+	float z1 = -PxPi / 2.0f;
 	float y = PxPi / 6.0f;
-	float z2 = -PxPi / 2.0f; 
+	float z2 = PxPi / 2.0f; 
 
 	PxQuat qz1(z1, Vector3(0.0f, 0.0f, 1.0f));
 	PxQuat qy(y, Vector3(0.0f, 1.0f, 0.0f));

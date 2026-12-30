@@ -129,7 +129,7 @@ void initPhysics(bool interactive)
 	SceneManager::instance().registerScene<LaboratorioScene>("Lab");
 	
 	// Cargar la escena inicial
-	SceneManager::instance().changeScene("Escena P0");
+	SceneManager::instance().changeScene("Escena P5");
 	
 }
 
